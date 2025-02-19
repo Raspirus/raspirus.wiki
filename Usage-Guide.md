@@ -37,7 +37,7 @@ If you need to customize Raspirus further, you can manually edit the configurati
 - **Centralized Config Distribution**: Replace the config file on each user's system upon startup to enforce a common configuration.
 - **Custom Settings**: Set specific values, such as the path to custom YARA rules or scan behavior preferences.
 
-For more details on how to use and modify the configuration file, refer to the [developers page](developers.md#configuration).
+For more details on how to use and modify the configuration file, refer to the [developers page](https://github.com/Raspirus/raspirus/wiki/Developers).
 
 ## Scanning
 
