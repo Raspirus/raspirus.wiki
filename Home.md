@@ -58,11 +58,6 @@ We'd love to hear from you! Depending on your needs, here are the best ways to g
 - For private matters, feel free to [email us][email].
 - If you have bug reports, feature requests, or other code-related issues, please use our [GitHub Issues][github-issues] system or the dedicated channels on our Discord server.
 
-### Quick Links
-- :simple-discord: [Discord](https://discord.gg/Vx7fW9PA8B)
-- :simple-gmail: [Email](mailto:raspirus.dev@gmail.com)
-- :simple-github: [GitHub](https://github.com/Raspirus/raspirus)
-
 
 [website]: https://raspirus.deno.dev
 [github-release-page]: https://github.com/Raspirus/raspirus/releases/latest
