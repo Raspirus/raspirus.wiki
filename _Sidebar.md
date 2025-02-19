@@ -1,13 +1,15 @@
 # Menu
+## General
 * [Home][home]
 * [Contributing][contributing]
 * [Developers][developers]
 * [FAQ][faq]
-* [Legal Information][legal-information]
-* [Privacy and Data Collection][privacy-and-data-collection]
 * [Scanning][scanning]
 * [Usage Guide][usage-guide]
-
+## Terms
+* [Legal Information][legal-information]
+* [Privacy and Data Collection][privacy-and-data-collection]
+* [License][license]
 
 [home]: https://github.com/myproject/wiki/Home
 [contributing]: https://github.com/Raspirus/raspirus/wiki/Contributing
@@ -17,3 +19,4 @@
 [privacy-and-data-collection]: https://github.com/Raspirus/raspirus/wiki/Privacy-and-Data-Collection
 [scanning]: https://github.com/Raspirus/raspirus/wiki/Scanning
 [usage-guide]: https://github.com/Raspirus/raspirus/wiki/Usage-Guide
+[license]: https://github.com/Raspirus/Raspirus/blob/main/LICENSE
