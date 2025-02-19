@@ -1,8 +1,9 @@
 # Menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [Contributing][contributing]
+* [Developers][developers]
+* [FAQ][faq]
+* [Legal Information][legal-information]
+* [Privacy and Data Collection][privacy-and-data-collection]
+* [Scanning][scanning]
+* [Usage Guide][usage-guide]
