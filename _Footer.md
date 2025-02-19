@@ -1,0 +1,3 @@
+- :simple-discord: [Discord](https://discord.gg/Vx7fW9PA8B)
+- :simple-gmail: [Email](mailto:raspirus.dev@gmail.com)
+- :simple-github: [GitHub](https://github.com/Raspirus/raspirus)
