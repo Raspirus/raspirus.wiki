@@ -1,5 +1,3 @@
-# Contributing  
-
 ## Code Contributions  
 
 We welcome contributions! Before starting, please:  
