@@ -11,7 +11,7 @@
 * [Privacy and Data Collection][privacy-and-data-collection]
 * [License][license]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/Raspirus/raspirus/wiki/Home
 [contributing]: https://github.com/Raspirus/raspirus/wiki/Contributing
 [developers]: https://github.com/Raspirus/raspirus/wiki/Developers
 [faq]: https://github.com/Raspirus/raspirus/wiki/FAQ
