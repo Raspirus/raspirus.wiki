@@ -11,7 +11,7 @@ To begin development, follow these steps:
     git clone https://github.com/Raspirus/raspirus.git
     cd raspirus
     ```  
-2. Install [Rust](https://www.rust-lang.org/tools/install).  
+2. Install [Rust][rust-page].  
 3. Install the Raspirus package:  
     ```sh
     cargo install .
@@ -130,4 +130,9 @@ Raspirus has a **built-from-scratch updater** that:
 
 The update `.zip` should contain **uncompiled YARA `.yar` files**. The folder structure inside the archive does not matter, as files are added recursively.  
 
-📌 **Windows Users:** If Windows Defender interferes with compiled YARA rules, an optional script can disable Defender scanning. See [this script](https://github.com/Raspirus/yara-rules/blob/main/scripts/windows.ps1).  
+📌 **Windows Users:** If Windows Defender interferes with compiled YARA rules, an optional script can disable Defender scanning. See [this script][windows-script].  
+
+
+
+[rust-page]: https://www.rust-lang.org/tools/install
+[windows-script]: https://github.com/Raspirus/yara-rules/blob/main/scripts/windows.ps1
