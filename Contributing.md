@@ -6,28 +6,21 @@ We welcome contributions! Before starting, please:
 - **Follow documentation & coding standards.**  
 - **Write tests** when applicable.  
 
-🔗 **[Read the Code of Conduct](https://github.com/Raspirus/docs/blob/main/CODE_OF_CONDUCT.md)**  
+🔗 **[Read the Code of Conduct][read-the-code-of-conduct]**  
 
 ## Documentation Contributions  
 
-Our documentation is built with [MkDocs](https://www.mkdocs.org/user-guide/installation/) and enhanced with the [Material Theme](https://squidfunk.github.io/mkdocs-material/reference/).  
-
-To contribute:  
-
-1. Clone the [documentation repository](https://github.com/Raspirus/docs).  
-2. Set up MkDocs locally.  
-3. Submit a pull request with your improvements.  
+If you find something is misisng in this documentation, simply extend the page or add a new one!
 
 ## Translation Contributions  
 
-Raspirus is multilingual! We use [Crowdin](https://crowdin.com/project/raspirus) for translations.  
-
-- GUI translations use JSON files.  
-- Documentation translations follow the [contribution guide](https://raspirus.github.io/docs/guides).  
+Raspirus is multilingual! The translations are saved in a key-value pattern in the [JSON files][json-files].
+You can simply add a new JSON file with the language code as name and translate them. 
+Make sure to use the named keys as in the english file.
 
 ## Artwork & Media  
 
-We maintain a separate [media repository](https://github.com/Raspirus/media) for:  
+We maintain a separate [media repository][media-repo] for:  
 
 - Logos, banners, and promotional images.  
 - PowerPoints, articles, and infographics.  
@@ -38,8 +31,15 @@ Feel free to contribute and improve Raspirus’s visual presence!
 
 Join the discussion and help shape Raspirus:  
 
-- 💬 **[Join our Discord](https://discord.gg/Vx7fW9PA8B)**  
-- 💰 **[Consider sponsoring Raspirus](https://github.com/sponsors/Raspirus)**  
+- 💬 **[Join our Discord][discord]**  
+- 💰 **[Consider sponsoring Raspirus][sponsoring]**  
 - 🌍 **Spread the word!**  
 
 Thank you for your support and contributions! 🚀  
+
+
+[read-the-code-of-conduct]: https://github.com/Raspirus/docs/blob/main/CODE_OF_CONDUCT.md
+[json-files]: https://github.com/Raspirus/raspirus/tree/main/src/assets/locales
+[media-repo]: https://github.com/Raspirus/media
+[discord]: https://discord.gg/Vx7fW9PA8B
+[sponsoring]: https://github.com/sponsors/Raspirus
