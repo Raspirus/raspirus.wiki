@@ -1,5 +1,3 @@
-# Home
-
 ## Introduction  
 
 Raspirus is a lightweight, rules-based malware scanner designed for scanning files and directories. Originally developed to scan USB drives using a Raspberry Pi, it has since expanded to support local file and folder scanning on multiple platforms.  
